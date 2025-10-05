@@ -1,0 +1,7 @@
+cd /ścieżka/do/osp-app
+git init
+git checkout -b main
+git add .
+git commit -m "Initial commit: OSP App (React+Vite+Capacitor)"
+git remote add origin https://github.com/TWOJE_KONTO/osp-app.git
+git push -u origin main
